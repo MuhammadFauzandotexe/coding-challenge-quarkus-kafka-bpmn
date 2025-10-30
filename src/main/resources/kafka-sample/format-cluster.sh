@@ -1,0 +1,1 @@
+./bin/kafka-storage.sh format --cluster-id cuXHCyPfQH-blSZdJd-tNQ --config config/kraft/server.properties
